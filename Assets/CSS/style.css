@@ -1084,7 +1084,7 @@ nav ul li a:hover{
 }
 
 .service-sec-content h2{
-    font-size: 80px;
+    font-size: 40px;
     margin-bottom: 40px;
 
     
@@ -1093,24 +1093,24 @@ nav ul li a:hover{
 .service-sec-content h4{
     color: black;
     margin-bottom: 30px;
-    font-size: 50px;
+    font-size: 30px;
 }
 
 .service-sec-content p{
   font-size: 32px;
-    margin-bottom: 28px;
+    margin-bottom: 22px;
     color: black;
 }
 
 .service-sec-content h5{
     margin-bottom: 20px;
-    font-size: 40px;
+    font-size: 30px;
 }
 
 /* List */
 .service-sec-content ul{
     list-style: none;
-    font-size: 32px;
+    font-size: 24px;
 }
 
 .service-sec-content ul li{
@@ -1776,7 +1776,7 @@ nav ul li a:hover{
 }
 
 .values h2{
-    font-size: 40px;
+    font-size: 30px;
     margin-bottom: 40px;
     font-family: 'oswald';
 }
@@ -1789,7 +1789,7 @@ nav ul li a:hover{
 }
 
 .value-card{
-    width: 400px;
+    width: 300px;
     background: #f4f4f4;
     padding: 25px;
     border-radius: 12px;
@@ -1846,8 +1846,8 @@ nav ul li a:hover{
 }
 
 .team-card img{
-    width: 300px;
-    height: 300px;
+    width: 200px;
+    height: 200px;
     border-radius: 50%;
     object-fit: cover;
     margin-bottom: 15px;
